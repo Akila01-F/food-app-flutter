@@ -1,0 +1,219 @@
+[
+  {
+    "id": "1",
+    "name": "Classic Beef Burger",
+    "description": "Juicy beef patty with lettuce, tomato, onion, and our special sauce",
+    "price": 12.99,
+    "category": "Burgers",
+    "image": "assets/images/beef_burger.png",
+    "isVegetarian": false,
+    "ingredients": ["Beef patty", "Lettuce", "Tomato", "Onion", "Special sauce", "Sesame bun"],
+    "nutritionInfo": {
+      "calories": 580,
+      "protein": "28g",
+      "carbs": "45g",
+      "fat": "32g"
+    },
+    "rating": 4.5,
+    "preparationTime": "15 minutes"
+  },
+  {
+    "id": "2",
+    "name": "Chicken Deluxe Burger",
+    "description": "Grilled chicken breast with avocado, bacon, and ranch dressing",
+    "price": 14.99,
+    "category": "Burgers",
+    "image": "assets/images/chicken_burger.png",
+    "isVegetarian": false,
+    "ingredients": ["Chicken breast", "Avocado", "Bacon", "Ranch dressing", "Brioche bun"],
+    "nutritionInfo": {
+      "calories": 620,
+      "protein": "35g",
+      "carbs": "38g",
+      "fat": "35g"
+    },
+    "rating": 4.7,
+    "preparationTime": "18 minutes"
+  },
+  {
+    "id": "3",
+    "name": "Margherita Pizza",
+    "description": "Fresh mozzarella, tomato sauce, and basil on thin crust",
+    "price": 16.99,
+    "category": "Pizza",
+    "image": "assets/images/margherita_pizza.png",
+    "isVegetarian": true,
+    "ingredients": ["Mozzarella cheese", "Tomato sauce", "Fresh basil", "Olive oil", "Thin crust"],
+    "nutritionInfo": {
+      "calories": 720,
+      "protein": "32g",
+      "carbs": "85g",
+      "fat": "28g"
+    },
+    "rating": 4.3,
+    "preparationTime": "20 minutes"
+  },
+  {
+    "id": "4",
+    "name": "Pepperoni Pizza",
+    "description": "Classic pepperoni with mozzarella cheese and tomato sauce",
+    "price": 19.99,
+    "category": "Pizza",
+    "image": "assets/images/pepperoni_pizza.png",
+    "isVegetarian": false,
+    "ingredients": ["Pepperoni", "Mozzarella cheese", "Tomato sauce", "Italian herbs", "Regular crust"],
+    "nutritionInfo": {
+      "calories": 850,
+      "protein": "38g",
+      "carbs": "88g",
+      "fat": "42g"
+    },
+    "rating": 4.6,
+    "preparationTime": "22 minutes"
+  },
+  {
+    "id": "5",
+    "name": "Sweet and Sour Chicken",
+    "description": "Crispy chicken pieces with bell peppers and pineapple in sweet and sour sauce",
+    "price": 15.99,
+    "category": "Chinese",
+    "image": "assets/images/sweet_sour_chicken.png",
+    "isVegetarian": false,
+    "ingredients": ["Chicken breast", "Bell peppers", "Pineapple", "Sweet and sour sauce", "Jasmine rice"],
+    "nutritionInfo": {
+      "calories": 650,
+      "protein": "30g",
+      "carbs": "75g",
+      "fat": "22g"
+    },
+    "rating": 4.4,
+    "preparationTime": "25 minutes"
+  },
+  {
+    "id": "6",
+    "name": "Kung Pao Chicken",
+    "description": "Spicy stir-fried chicken with peanuts and vegetables",
+    "price": 16.99,
+    "category": "Chinese",
+    "image": "assets/images/kung_pao_chicken.png",
+    "isVegetarian": false,
+    "ingredients": ["Chicken thigh", "Peanuts", "Sichuan peppers", "Vegetables", "Spicy sauce"],
+    "nutritionInfo": {
+      "calories": 580,
+      "protein": "32g",
+      "carbs": "35g",
+      "fat": "35g"
+    },
+    "rating": 4.8,
+    "preparationTime": "20 minutes"
+  },
+  {
+    "id": "7",
+    "name": "Crispy Chicken Wings",
+    "description": "Golden crispy chicken wings with honey BBQ glaze",
+    "price": 8.99,
+    "category": "Snacks",
+    "image": "assets/images/chicken_wings.png",
+    "isVegetarian": false,
+    "ingredients": ["Chicken wings", "BBQ sauce", "Honey", "Spices", "Celery sticks"],
+    "nutritionInfo": {
+      "calories": 420,
+      "protein": "28g",
+      "carbs": "15g",
+      "fat": "28g"
+    },
+    "rating": 4.5,
+    "preparationTime": "12 minutes"
+  },
+  {
+    "id": "8",
+    "name": "Mozzarella Sticks",
+    "description": "Breaded mozzarella cheese sticks served with marinara sauce",
+    "price": 6.99,
+    "category": "Snacks",
+    "image": "assets/images/mozzarella_sticks.png",
+    "isVegetarian": true,
+    "ingredients": ["Mozzarella cheese", "Breadcrumbs", "Marinara sauce", "Italian herbs"],
+    "nutritionInfo": {
+      "calories": 380,
+      "protein": "18g",
+      "carbs": "25g",
+      "fat": "24g"
+    },
+    "rating": 4.2,
+    "preparationTime": "8 minutes"
+  },
+  {
+    "id": "9",
+    "name": "Chicken Curry with Rice",
+    "description": "Authentic Sri Lankan chicken curry served with fragrant basmati rice",
+    "price": 13.99,
+    "category": "Rice and Curry",
+    "image": "assets/images/chicken_curry_rice.png",
+    "isVegetarian": false,
+    "ingredients": ["Chicken", "Coconut milk", "Curry spices", "Basmati rice", "Fresh herbs"],
+    "nutritionInfo": {
+      "calories": 680,
+      "protein": "35g",
+      "carbs": "65g",
+      "fat": "28g"
+    },
+    "rating": 4.7,
+    "preparationTime": "30 minutes"
+  },
+  {
+    "id": "10",
+    "name": "Vegetable Curry with Rice",
+    "description": "Mixed vegetable curry with coconut milk and aromatic spices",
+    "price": 11.99,
+    "category": "Rice and Curry",
+    "image": "assets/images/vegetable_curry_rice.png",
+    "isVegetarian": true,
+    "ingredients": ["Mixed vegetables", "Coconut milk", "Curry spices", "Basmati rice", "Cilantro"],
+    "nutritionInfo": {
+      "calories": 520,
+      "protein": "12g",
+      "carbs": "78g",
+      "fat": "18g"
+    },
+    "rating": 4.3,
+    "preparationTime": "25 minutes"
+  },
+  {
+    "id": "11",
+    "name": "Fresh Orange Juice",
+    "description": "Freshly squeezed orange juice with no added sugar",
+    "price": 4.99,
+    "category": "Beverages",
+    "image": "assets/images/orange_juice.png",
+    "isVegetarian": true,
+    "ingredients": ["Fresh oranges", "Ice"],
+    "nutritionInfo": {
+      "calories": 120,
+      "protein": "2g",
+      "carbs": "28g",
+      "fat": "0g"
+    },
+    "rating": 4.6,
+    "preparationTime": "3 minutes"
+  },
+  {
+    "id": "12",
+    "name": "Iced Coffee",
+    "description": "Cold brew coffee served with ice and cream",
+    "price": 3.99,
+    "category": "Beverages",
+    "image": "assets/images/iced_coffee.png",
+    "isVegetarian": true,
+    "ingredients": ["Cold brew coffee", "Ice", "Cream", "Sugar syrup"],
+    "nutritionInfo": {
+      "calories": 80,
+      "protein": "1g",
+      "carbs": "12g",
+      "fat": "3g"
+    },
+    "rating": 4.4,
+    "preparationTime": "2 minutes"
+  }
+]
+
