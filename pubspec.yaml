@@ -57,6 +57,7 @@ dependencies:
   # Local Storage and Data
   shared_preferences: ^2.3.2
   path_provider: ^2.1.4
+  flutter_secure_storage: ^9.2.2
 
   # Image Handling
   cached_network_image: ^3.4.1

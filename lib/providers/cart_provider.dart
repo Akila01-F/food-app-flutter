@@ -27,13 +27,18 @@ class CartProvider with ChangeNotifier {
           menuItemId: menuItem.id,
           name: menuItem.name,
           price: menuItem.price,
-          image: menuItem.image,
+          image: menuItem.image ?? '', // Fix nullable image issue
           quantity: quantity,
           category: menuItem.category,
         ),
       );
     }
     notifyListeners();
+  }
+
+  // Add alias method for addItem to match usage in screens
+  void addItem(MenuItem menuItem, {int quantity = 1}) {
+    addToCart(menuItem, quantity: quantity);
   }
 
   void removeFromCart(String cartItemId) {

@@ -4,6 +4,7 @@ import 'providers/menu_provider.dart';
 import 'providers/cart_provider.dart';
 import 'providers/theme_provider.dart';
 import 'providers/device_capabilities_provider.dart';
+import 'providers/auth_provider.dart';
 import 'router/app_router.dart';
 
 void main() async {
@@ -26,6 +27,7 @@ class CafeSenApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         ChangeNotifierProvider.value(value: themeProvider),
+        ChangeNotifierProvider(create: (_) => AuthProvider()),
         ChangeNotifierProvider(create: (_) => MenuProvider()),
         ChangeNotifierProvider(create: (_) => CartProvider()),
         ChangeNotifierProvider(create: (_) => DeviceCapabilitiesProvider()),

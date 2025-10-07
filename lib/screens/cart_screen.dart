@@ -110,17 +110,23 @@ class CartScreen extends StatelessWidget {
 
                             // Item details
                             Expanded(
+                              flex: 2,
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
+                                mainAxisSize: MainAxisSize.min,
                                 children: [
                                   Text(
                                     item.name,
                                     style: Theme.of(context).textTheme.titleMedium,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
                                   ),
                                   const SizedBox(height: 4),
                                   Text(
                                     item.category,
                                     style: Theme.of(context).textTheme.bodySmall,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
                                   ),
                                   const SizedBox(height: 8),
                                   Text(
@@ -128,59 +134,71 @@ class CartScreen extends StatelessWidget {
                                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                                       color: Theme.of(context).primaryColor,
                                     ),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
                                   ),
                                 ],
                               ),
                             ),
 
                             // Quantity controls
-                            Column(
-                              children: [
-                                Row(
-                                  children: [
-                                    IconButton(
-                                      onPressed: () {
-                                        cartProvider.updateQuantity(
-                                          item.id,
-                                          item.quantity - 1,
-                                        );
-                                      },
-                                      icon: const Icon(Icons.remove_circle_outline),
-                                      constraints: const BoxConstraints(
-                                        minWidth: 32,
-                                        minHeight: 32,
+                            Expanded(
+                              flex: 1,
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Row(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      SizedBox(
+                                        width: 32,
+                                        height: 32,
+                                        child: IconButton(
+                                          onPressed: () {
+                                            cartProvider.updateQuantity(
+                                              item.id,
+                                              item.quantity - 1,
+                                            );
+                                          },
+                                          icon: const Icon(Icons.remove_circle_outline, size: 20),
+                                          padding: EdgeInsets.zero,
+                                        ),
                                       ),
-                                    ),
-                                    Container(
-                                      width: 40,
-                                      alignment: Alignment.center,
-                                      child: Text(
-                                        '${item.quantity}',
-                                        style: Theme.of(context).textTheme.titleMedium,
+                                      Container(
+                                        width: 30,
+                                        alignment: Alignment.center,
+                                        child: Text(
+                                          '${item.quantity}',
+                                          style: Theme.of(context).textTheme.titleSmall,
+                                        ),
                                       ),
-                                    ),
-                                    IconButton(
-                                      onPressed: () {
-                                        cartProvider.updateQuantity(
-                                          item.id,
-                                          item.quantity + 1,
-                                        );
-                                      },
-                                      icon: const Icon(Icons.add_circle_outline),
-                                      constraints: const BoxConstraints(
-                                        minWidth: 32,
-                                        minHeight: 32,
+                                      SizedBox(
+                                        width: 32,
+                                        height: 32,
+                                        child: IconButton(
+                                          onPressed: () {
+                                            cartProvider.updateQuantity(
+                                              item.id,
+                                              item.quantity + 1,
+                                            );
+                                          },
+                                          icon: const Icon(Icons.add_circle_outline, size: 20),
+                                          padding: EdgeInsets.zero,
+                                        ),
                                       ),
-                                    ),
-                                  ],
-                                ),
-                                Text(
-                                  '\$${item.totalPrice.toStringAsFixed(2)}',
-                                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                                    fontWeight: FontWeight.bold,
+                                    ],
                                   ),
-                                ),
-                              ],
+                                  const SizedBox(height: 4),
+                                  Text(
+                                    '\$${item.totalPrice.toStringAsFixed(2)}',
+                                    style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                ],
+                              ),
                             ),
                           ],
                         ),

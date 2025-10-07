@@ -224,10 +224,10 @@ class ItemDetailScreen extends StatelessWidget {
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.spaceAround,
                           children: [
-                            _buildNutritionItem(context, 'Calories', '${item.nutritionInfo.calories}'),
-                            _buildNutritionItem(context, 'Protein', item.nutritionInfo.protein),
-                            _buildNutritionItem(context, 'Carbs', item.nutritionInfo.carbs),
-                            _buildNutritionItem(context, 'Fat', item.nutritionInfo.fat),
+                            _buildNutritionItem(context, 'Calories', '${item.nutritionInfo?.calories ?? 0}'),
+                            _buildNutritionItem(context, 'Protein', item.nutritionInfo?.protein ?? 'N/A'),
+                            _buildNutritionItem(context, 'Carbs', item.nutritionInfo?.carbs ?? 'N/A'),
+                            _buildNutritionItem(context, 'Fat', item.nutritionInfo?.fat ?? 'N/A'),
                           ],
                         ),
                       ),
@@ -337,6 +337,7 @@ class ItemDetailScreen extends StatelessWidget {
 
   Widget _buildNutritionItem(BuildContext context, String label, String value) {
     return Column(
+      mainAxisSize: MainAxisSize.min,
       children: [
         Text(
           value,
@@ -344,11 +345,17 @@ class ItemDetailScreen extends StatelessWidget {
             fontWeight: FontWeight.bold,
             color: Theme.of(context).primaryColor,
           ),
+          textAlign: TextAlign.center,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
         ),
         const SizedBox(height: 4),
         Text(
           label,
           style: Theme.of(context).textTheme.bodySmall,
+          textAlign: TextAlign.center,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
         ),
       ],
     );

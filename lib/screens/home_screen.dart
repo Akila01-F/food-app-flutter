@@ -92,11 +92,14 @@ class _HomeScreenState extends State<HomeScreen> {
                             size: 16,
                           ),
                           const SizedBox(width: 8),
-                          Text(
-                            deviceProvider.connectionStatusText,
-                            style: const TextStyle(
-                              color: Colors.white70,
-                              fontSize: 12,
+                          Expanded(
+                            child: Text(
+                              deviceProvider.connectionStatusText,
+                              style: const TextStyle(
+                                color: Colors.white70,
+                                fontSize: 12,
+                              ),
+                              overflow: TextOverflow.ellipsis,
                             ),
                           ),
                         ],
@@ -117,9 +120,9 @@ class _HomeScreenState extends State<HomeScreen> {
                   height: 40,
                   child: ListView.builder(
                     scrollDirection: Axis.horizontal,
-                    itemCount: menuProvider.categories.length,
+                    itemCount: menuProvider.uniqueCategories.length,
                     itemBuilder: (context, index) {
-                      final category = menuProvider.categories[index];
+                      final category = menuProvider.uniqueCategories[index];
                       return Padding(
                         padding: const EdgeInsets.only(right: 8),
                         child: CategoryChip(
@@ -141,7 +144,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 const SizedBox(height: 16),
                 SizedBox(
-                  height: 280,
+                  height: 320,
                   child: ListView.builder(
                     scrollDirection: Axis.horizontal,
                     itemCount: menuProvider.menuItems.take(5).length,
